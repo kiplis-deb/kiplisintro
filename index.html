@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>kipliyaudah.v2 — digital hangout</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <!-- animated gradient background -->
+    <div class="bg-orb orb-1"></div>
+    <div class="bg-orb orb-2"></div>
+    <div class="bg-orb orb-3"></div>
+    <div class="grid-overlay"></div>
+
+    <!-- custom cursor -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-ring"></div>
+
+    <!-- nav -->
+    <nav class="nav">
+        <div class="logo">
+            <span class="logo-bracket">[</span>
+            <span class="logo-text">kipliiiii</span>
+            <span class="logo-bracket">]</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#home" data-text="home">home</a></li>
+            <li><a href="#about" data-text="about">about</a></li>
+            <li><a href="#vibes" data-text="vibes">vibes</a></li>
+            <li><a href="#contact" data-text="connect">connect</a></li>
+        </ul>
+        <button class="menu-toggle" aria-label="menu">
+            <span></span><span></span>
+        </button>
+    </nav>
+
+    <main>
+        <!-- hero -->
+        <section id="home" class="hero">
+            <div class="hero-tag">
+                <span class="status-dot"></span>
+                <span>available for collabs</span>
+            </div>
+            <h1 class="hero-title">
+                <span class="line line-1"><span class="word">Hi!</span> 
+                <span class="line line-3"><span class="word small">i'm just a chill guy</span></span>
+                <span class="line line-4"><span class="word handle">hi, i made this</span></span>
+            </h1>
+            <p class="hero-sub">
+                scroll through — there's a bunch of stuffs to see ↓
+            </p>
+            <div class="scroll-indicator">
+                <div class="mouse">
+                    <div class="wheel"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- about -->
+        <section id="about" class="about">
+            <div class="section-header">
+                <span class="section-number">01</span>
+                <h2 class="section-title">about <span class="cursor-blink">_</span></h2>
+            </div>
+            <div class="about-grid">
+                <div class="about-text reveal">
+                    <p>i spend most of my time chasing <span class="hl">good energy</span>, weird ideas, and the perfect playlist. i'm into design, film, code, and the kind of late-night conversations that change how you see the world.</p>
+                    <p>no long bio. no corporate jargon. just a person who likes making things that feel <span class="hl">real</span>.</p>
+                </div>
+                <div class="about-stats">
+                    <div class="stat reveal">
+                        <div class="stat-num" data-target="1"></div>
+                        <div class="stat-label">and only post on the gram</div>
+                    </div>
+                    <div class="stat reveal">
+                        <div class="stat-num" data-target="2">0</div>
+                        <div class="stat-label">side projects running</div>
+                    </div>
+                    <div class="stat reveal">
+                        <div class="stat-num" data-target="4">0</div>
+                        <div class="stat-label">tabs always open</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- vibes / interests -->
+        <section id="vibes" class="vibes">
+            <div class="section-header">
+                <span class="section-number">02</span>
+                <h2 class="section-title">Things i like <span class="cursor-blink">_</span></h2>
+            </div>
+            <div class="vibe-grid">
+                <div class="vibe-card reveal" data-tilt>
+                    <div class="vibe-icon">◐</div>
+                    <h3>Design</h3>
+                    <p>Typography, color, and the spaces in between.</p>
+                </div>
+                <div class="vibe-card reveal" data-tilt>
+                    <div class="vibe-icon">▶</div>
+                    <h3>Movies</h3>
+                    <p>Good stories told in interesting ways.</p>
+                </div>
+                <div class="vibe-card reveal" data-tilt>
+                    <div class="vibe-icon">⌘</div>
+                    <h3>Code</h3>
+                    <p>Telling computers what to do, basically.</p>
+                </div>
+                <div class="vibe-card reveal" data-tilt>
+                    <div class="vibe-icon">♪</div>
+                    <h3>Music</h3>
+                    <p>Always playing something, a guitarist btw :)</p>
+                </div>
+                <div class="vibe-card reveal" data-tilt>
+                    <div class="vibe-icon">✦</div>
+                    <h3>Aesthetics</h3>
+                    <p>How things look, feel, and move. That's why i made this website</p>
+                </div>
+                <div class="vibe-card reveal" data-tilt>
+                    <div class="vibe-icon">∞</div>
+                    <h3>Late nights</h3>
+                    <p>That's when the best ideas show up.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- contact / connect -->
+        <section id="contact" class="contact">
+            <div class="section-header">
+                <span class="section-number">03</span>
+                <h2 class="section-title">let's connect <span class="cursor-blink">_</span></h2>
+            </div>
+            <div class="contact-content reveal">
+                <p class="contact-lead">want to chat, collab, or just say hi? my instagram's the easiest place to find me.</p>
+                <a href="https://instagram.com/kipliyaudah.v2" target="_blank" rel="noopener noreferrer" class="cta-button">
+                    <span class="cta-bg"></span>
+                    <span class="cta-text">
+                        <svg class="insta-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+                            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+                        </svg>
+                        <span>follow @kipliyaudah.v2</span>
+                        <span class="cta-arrow">→</span>
+                    </span>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-line"></div>
+        <div class="footer-content">
+            <p>© 2026 — made with too much coffee</p>
+            <p class="footer-handle">Krishna L.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
